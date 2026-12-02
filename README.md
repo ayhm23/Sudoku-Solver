@@ -109,14 +109,6 @@ Full details: [docs/interfaces.md](docs/interfaces.md).
 | `Override` | dataclass | | a cell where the solver disagreed with the CNN, with a reason |
 | `SolveResult` | dataclass | | status, solution, read_givens, overrides, unique, cost, solve_time_s, message |
 
-## Module owners
-
-| Area | Owner | Code |
-|---|---|---|
-| Vision | `<name>` | `vision/`, `synth/` |
-| Perception | `<name>` | `perception/` |
-| Reasoning | `<name>` | `reasoning/` |
-| Evaluation & Demo | `<name>` | `eval/`, `scripts/`, `demo/` |
 
 ## Roadmap
 
@@ -125,7 +117,7 @@ Full details: [docs/interfaces.md](docs/interfaces.md).
 | 1 | Repo, interfaces, MaxSAT reasoning + baselines, simulated sweep, renderer, noise, digit dataset, grid detection on clean renders | done, see [docs/progress.md](docs/progress.md) |
 | 2 | CNN training + temperature scaling; robust grid detection and cell extraction; end-to-end harness; real-photo tooling | done, see [docs/progress.md](docs/progress.md) |
 | 3 | Full noise sweeps; ablations; real photos; failure gallery; demo UI ([Week 3 milestone](https://github.com/ayhm23/SudokuSolver/milestone/3)) | |
-| 4 | Report, viva preparation, final demo (deadline 27 Nov) | |
+| 4 | Report, viva preparation, final demo | |
 
 ## Week 2 results (real CNN, end to end)
 
